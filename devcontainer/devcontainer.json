@@ -1,0 +1,13 @@
+{
+  "name": "R Development",
+  "image": "rocker/rstudio:latest",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "REditorSupport.r",
+        "ms-vscode-remote.remote-containers"
+      ]
+    }
+  },
+  "postCreateCommand": "apt-get update && apt-get install -y r-base r-base-dev && R -e \"install.packages('tidyverse', repos='https://cloud.r-project.org')\""
+}
